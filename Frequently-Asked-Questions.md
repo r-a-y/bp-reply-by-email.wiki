@@ -1,3 +1,13 @@
+### How do I post new group forum topics via email?
+
+> Note: Make sure you have enabled the ["User Groups" and "Discussion Forums" components](http://codex.buddypress.org/getting-started/configure-buddypress-components/#bp-components).  For the Discussion Forums component, make sure you installed "[Forums for Groups](http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#bp-group-forums)" and that you've [enabled the discussion forum](http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/4/#enable-group-forum) for the group in question.
+
+1. Navigate to one of your groups. (eg. example.com/groups/my-group/).  Click on the "**Forum**" tab.
+1. Now, click on the "**New Topic**" link or button.
+1. You should now see a "Post New Topics via Email" header.  Click on the "**Find out how!**" link.  You should see something that looks like this:
+![Screenshot of 'Post New Topics via Email'](http://i.imgur.com/pL4lq.png)
+1. Copy the email address and compose a new email from the same email address you registered on WordPress with.  The subject line will become the topic title.
+
 ### How do I reply to group forum topics / posts via email?
 
 This feature requires installing the [BP Group Email Subscription Plugin](http://wordpress.org/extend/plugins/buddypress-group-email-subscription/).
@@ -6,8 +16,8 @@ This feature requires installing the [BP Group Email Subscription Plugin](http:/
 
 ### Why does Reply By Email rely on traffic on my site?
 
-BuddyPress Reply By Email hooks into Wordpress' scheduling functions and hooks.  (Good!)
-However, the way Wordpress works is these schedules are only fired when a user visits your site. (Not-so-good!)
+BuddyPress Reply By Email hooks into WordPress' scheduling functions and hooks.  (Good!)
+However, the way WordPress works is these schedules are only fired when a user visits your site. (Not-so-good!)
 
 For example, let's say I schedule BP Reply By Email to run every five minutes.  Six minutes pass by and I expect my task to run again, however if no user visits my site, the task will not run. (Tear runs down face!)
 
@@ -18,15 +28,14 @@ A potential solution is to use an external service to hit your website.  (Basica
 Here are a couple of free options that allow you to do just that!
 
 * [Pingdom](http://www.pingdom.com/#freemodal) - Free plan offers monitoring one website.  Intervals are configurable from 1, 5, 15, 30 or 60 minutes.
-* [Alertfox](http://alertfox.com/free-website-monitoring) - Free plan offers to check your site every five minutes.
-* [Was It Up?](http://wasitup.com) - Checks your website every five minutes.
 * [UptimeRobot](http://www.uptimerobot.com/) - Checks your website every five minutes.
+* [Alertfox](http://alertfox.com/free-website-monitoring) - Free plan offers to check your site every five minutes.
 
 If you know of any others, let me know and I'll list them here!
 
 ### Does Reply By Email work with alternate IMAP providers other than GMail?
 
-In theory, yes.  But, they hasn't been tested with the plugin so far.
+In theory, yes.  But, they haven't been tested with the plugin so far.
 
 If you decide to use another IMAP provider, you will need to make sure they support [address tags](http://en.wikipedia.org/wiki/Email_address#Address_tags).
 
