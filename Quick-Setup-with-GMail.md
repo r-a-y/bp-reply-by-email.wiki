@@ -14,6 +14,8 @@
 1. If you see the "--- Reply ABOVE THIS LINE to add a comment ---" line, that means the plugin is working.  Try replying to this email.
 1. The comment should post on the site!
 
+![Screenshot of a successfully-posted RBE item](http://i.imgur.com/APOgO.png)
+
 **Note:** The plugin depends on traffic on your site.  For example, let's say I schedule BP Reply By Email to run every five minutes.  Six minutes pass by and I expect the inbox check to run again, however if no user visits my site, the task will not run. (Tear runs down face!)  Read the [Frequently Asked Questions](https://github.com/r-a-y/bp-reply-by-email/wiki/Frequently-Asked-Questions#wiki-traffic) page for workarounds.
 
 ## Server Requirements <a name="server"></a>
