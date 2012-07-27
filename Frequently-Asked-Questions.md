@@ -1,4 +1,4 @@
-### How do I post new group forum topics via email?
+### How do I post new group forum topics via email? <a name="topic"></a>
 
 > Note: Make sure you have enabled the ["User Groups" and "Discussion Forums" components](http://codex.buddypress.org/getting-started/configure-buddypress-components/#bp-components).  For the Discussion Forums component, make sure you installed "[Forums for Groups](http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#bp-group-forums)" and that you've [enabled the discussion forum](http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/4/#enable-group-forum) for the group in question.
 
@@ -8,13 +8,13 @@
 ![Screenshot of 'Post New Topics via Email'](http://i.imgur.com/pL4lq.png)
 1. Copy the email address and compose a new email from the same email address you registered on WordPress with.  The subject line will become the topic title.
 
-### How do I reply to group forum topics / posts via email?
+### How do I reply to group forum topics / posts via email? <a name="reply"></a>
 
 This feature requires installing the [BP Group Email Subscription Plugin](http://wordpress.org/extend/plugins/buddypress-group-email-subscription/).
 
 **Note:** You can only reply to group forum topics and posts via email if you've setup your group to receive either "*All Mail*" or "*New Topics*" in BP Group Email Subscription.
 
-### Why does Reply By Email rely on traffic on my site?
+### Why does Reply By Email rely on traffic on my site? <a name="traffic"></a>
 
 BuddyPress Reply By Email hooks into WordPress' scheduling functions and hooks.  (Good!)
 However, the way WordPress works is these schedules are only fired when a user visits your site. (Not-so-good!)
@@ -33,7 +33,7 @@ Here are a couple of free options that allow you to do just that!
 
 If you know of any others, let me know and I'll list them here!
 
-### Does Reply By Email work with alternate IMAP providers other than GMail?
+### Does Reply By Email work with alternate IMAP providers other than GMail? <a name="imap"></a>
 
 In theory, yes.  But, they haven't been tested with the plugin so far.
 
