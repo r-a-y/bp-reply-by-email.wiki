@@ -1,1 +1,0 @@
-Welcome to the bp-reply-by-email wiki!
