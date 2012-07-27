@@ -5,7 +5,7 @@
 ### (2) Activate the plugin!
 1. Now, login to the WP dashboard and activate the **BuddyPress Reply By Email** plugin. (If you're using Multisite, at this time, it is recommended to activate the plugin on the root blog only. Do not network-activate the plugin.)
 1. Once you've activated the plugin, navigate to "**BuddyPress > BP Reply By Email**". (If you're using Multisite, navigate to the root blog's dashboard and navigate to "**Settings > BP Reply By Email**".)
-1. If you see a section called "Webhost Warnings", please resolve any issues that appear. (See "Server Requirements" section below.)
+1. If you see a section called "Webhost Warnings", please resolve any issues that appear. (See "[Server Requirements](#server)" section below.)
 1. On the settings page, check the "**Using GMail?**" checkbox and in the **Username** field, enter in the full email address you created in step 1.  Also enter in the password in the **Password** field.  Submit the form.
 
 ### (3) Test the plugin!
@@ -14,9 +14,9 @@
 1. If you see the "--- Reply ABOVE THIS LINE to add a comment ---" line, that means the plugin is working.  Try replying to this email.
 1. The comment should post on the site!
 
-**Note:** The plugin depends on traffic on your site.  For example, let's say I schedule BP Reply By Email to run every five minutes.  Six minutes pass by and I expect the inbox check to run again, however if no user visits my site, the task will not run. (Tear runs down face!)  Read the Frequently Asked Questions page for workarounds.
+**Note:** The plugin depends on traffic on your site.  For example, let's say I schedule BP Reply By Email to run every five minutes.  Six minutes pass by and I expect the inbox check to run again, however if no user visits my site, the task will not run. (Tear runs down face!)  Read the [Frequently Asked Questions](https://github.com/r-a-y/bp-reply-by-email/wiki/Frequently-Asked-Questions#wiki-traffic) page for workarounds.
 
-## Server Requirements
+## Server Requirements <a name="server"></a>
 * [IMAP module] (http://www.php.net/manual/en/imap.installation.php) (required) (with OpenSSL recommended)
 * Safe mode off (recommended)
 
