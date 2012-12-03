@@ -21,7 +21,10 @@
 ## Server Requirements <a name="server"></a>
 * [IMAP module] (http://www.php.net/manual/en/imap.installation.php) (required) (with OpenSSL recommended)
 * Safe mode off (recommended)
+* A VPS or dedicated server (recommended)
 
 If you find that the IMAP module isn't enabled on your server, ask your hosting provider to see if they can enable it for you.
 
 **Note:** Some shared hosts do not allow the IMAP module to be enabled for PHP.  If you're on such a hosting account, BP Reply By Email plugin will not work.  (GoDaddy is a prime example.)  Consider finding a different host.
+
+**Note 2:**  Using a shared host is not recommended due to the persistent nature of the plugin.  Technically, this plugin uses the set_time_limit() function, which shared hosts mostly ignore.  If you encounter issues, try setting the "Keep Alive Connection" limit in the settings area to a shorter duration like 1 or 2 minutes.  However, this still might not solve the problem.  The codebase could be improved to help those on shared hosts, but this is not a priority at the moment.
