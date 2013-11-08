@@ -42,8 +42,6 @@ If you decide to use another IMAP provider, you will need to make sure they supp
 Some free options include:
 
 * [Yandex Mail](http://mail.yandex.com)
-* [My Opera Mail](https://mail.opera.com/)
-* [FastMail.fm](http://www.fastmail.fm/?STKI=6098221) (Note: Fastmail link is a referral link).
 
 All options above use "+" as their address tag.
 
