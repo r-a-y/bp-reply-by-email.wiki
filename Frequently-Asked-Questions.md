@@ -1,7 +1,7 @@
 ### How do I post new group forum topics via email? <a name="topic"></a>
 
-> Note: Make sure you are using bbPress and that you have configured bbPress to support BuddyPress group forums:
-http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#a-set-up-sitewide-forums-only
+> Note: Please read the following guide to configure bbPress first before reading -
+https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
 
 1. Navigate to one of your groups. (eg. example.com/groups/my-group/).  Click on the "**Forum**" tab.
 1. Now, click on the "**New Topic**" link or button.
