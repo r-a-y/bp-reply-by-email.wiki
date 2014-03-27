@@ -47,3 +47,8 @@ Some free options include:
 All options above use "+" as their address tag.
 
 The plan is to test these in the future and add preconfigured options to the plugin if they work; if you have a chance to test and can verify they work, please let me know! :)
+
+### bbPress
+
+For other bbPress-related issues, view this page:
+https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
