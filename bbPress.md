@@ -1,5 +1,10 @@
 This is a troubleshooting guide for issues using bbPress.
 
+#### How do I configure bbPress to work with BP Reply By Email?
+
+Follow this guide:
+http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#a-set-up-sitewide-forums-only
+
 #### My users are receiving a "you do not have the ability to post replies" email when trying to reply via email
 
 Users need to have at least a forum participant role to post and reply.  bbPress dynamically sets this role when the user is logged in, but for the purposes of BP Reply By Email, their role needs to be actually set in the database.
