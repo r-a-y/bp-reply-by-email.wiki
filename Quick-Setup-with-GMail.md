@@ -7,6 +7,7 @@
 1. Once you've activated the plugin, navigate to "**BuddyPress > BP Reply By Email**". (If you're using Multisite, navigate to the root blog's dashboard and navigate to "**Settings > BP Reply By Email**".)
 1. If you see a section called "Webhost Warnings", please resolve any issues that appear. (See "[Server Requirements](#server)" section below.)
 1. On the settings page, check the "**Using GMail?**" checkbox and in the **Username** field, enter in the full email address you created in step 1.  Also enter in the password in the **Password** field.  Submit the form.
+1. If you want to use bbPress for group forums, follow this guide as well - https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
 
 ### (3) Test the plugin!
 1. You should now see a section called "Schedule Info" at the top.  If Reply By Email is *CONNECTED*, navigate to your profile and @mention someone.  That person should receive an email notification with the following:
