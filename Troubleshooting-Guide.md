@@ -50,3 +50,8 @@ You can view this log by navigating to **/wp-content/bp-rbe-debug.log** on your 
 If you are seeing a lot of "Uh-oh! Looks like RBE is stuck!" entries, then you'll need to set your "Keep Alive Connection" limit to a lower interval until you no longer see this error on a consistent basis.
 
 Note down any errors you find and either [post a new issue](https://github.com/r-a-y/bp-reply-by-email/issues) publicly or contact me privately [here](http://scr.im/emailray).
+
+### bbPress
+
+For bbPress-related issues, view this page:
+https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
