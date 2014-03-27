@@ -1,6 +1,6 @@
 This is a troubleshooting guide for issues using bbPress.
 
-#### How do I configure bbPress to work with BP Reply By Email?
+#### How do I configure bbPress to work with BuddyPress and BP Reply By Email?
 
 Follow this guide:
 http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#a-set-up-sitewide-forums-only
