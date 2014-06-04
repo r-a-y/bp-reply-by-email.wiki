@@ -4,7 +4,6 @@ This is a troubleshooting guide for issues using bbPress.
 
 Follow this guide:
 http://codex.buddypress.org/getting-started/installing-group-and-sitewide-forums/#a-set-up-sitewide-forums-only
-
 #### (2) My users are receiving a "you do not have the ability to post replies" email when trying to reply via email
 
 Users need to have at least a forum participant role to post and reply.  bbPress dynamically sets this role when the user is logged in, but for the purposes of BP Reply By Email, their role needs to be actually set in the database.
@@ -26,7 +25,15 @@ If you need to set the forum role for an individual user manually, you can do so
 * For the "**Forum Role**", select "Participant"
 * Save
 
-#### (3) bbPress doesn't record its forum posts into the group activity stream.  Why?
+#### (3) Group forum replies are not showing up on the group forum topic
+
+This can occur when you have the activity commenting option for forum posts enabled in BuddyPress.  At the moment, activity commenting does not sync back to the original forum topic.  RBE also does not support this feature.
+
+To fix this, disable activity commenting for forum posts:
+
+![bp-settings](https://cloud.githubusercontent.com/assets/505921/3179216/44d7434c-ec23-11e3-8049-6b6838004620.jpg)
+
+#### (4) bbPress doesn't record its forum posts into the group activity stream.  Why?
 
 If you have the "Search Engine Visibility" option disabled under **Settings > Reading** in the WP admin dashboard, due to a quirk with bbPress, no forum activity will be recorded into the BuddyPress activity stream.
 
