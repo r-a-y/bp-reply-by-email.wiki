@@ -1,8 +1,8 @@
 ## Plugin installation
 
-First thing, we're going to do is install the plugin.
+First thing we're going to do is install the plugin.
 
-1. Download the latest master version or tagged version of the plugin.
+1. Download the [latest master version](https://github.com/r-a-y/bp-reply-by-email/archive/master.zip) or [tagged version](https://github.com/r-a-y/bp-reply-by-email/releases) of the plugin.
 2. Activate and install the plugin.
 3. In the WP admin dashboard, navigate to `BuddyPress > BP Reply By Email`
 
