@@ -1,3 +1,32 @@
+## 1 ) Plugin conflicts
+
+**bbPress**
+
+For bbPress-related issues, view this page:  
+https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
+
+**wpMandrill**
+
+There is a conflict with the wpMandrill plugin.  If you want to use RBE, but still use Mandrill to send out email, follow these instructions:  
+https://github.com/r-a-y/bp-reply-by-email/issues/31#issuecomment-14404127
+
+**WP-SpamShield Anti-Spam**
+
+If you are using RBE in Inbound Mode, Mandrill's webhook will fail to post back a response to the server:  
+https://wordpress.org/support/topic/reply-by-email-not-working-with-mandrill#post-7806333
+
+At this time, if you want to use RBE in Inbound Mode, you'll have to disable it.  This section will be updated if there is a workaround.
+
+## 2) Check Debug log
+
+If you've connected successfully, but still haven't seen your post, RBE comes equipped with a debug log.
+
+You can view this log by navigating to **/wp-content/bp-rbe-debug.log** on your server.
+
+Note down any errors you find and either [post a new issue](https://github.com/r-a-y/bp-reply-by-email/issues) publicly or contact me privately [here](http://scr.im/emailray).
+
+## 3) IMAP Mode ##
+
 ### I replied to a RBE email, but it hasn't posted on my site yet <a name="no-post"></a>
 
 Here are some things to try:
@@ -17,21 +46,4 @@ If your reply email is in there, then that's the reason your reply was not poste
 
 If you're on a shared host, you will not have the most optimal performance.
 
-Read the [Server Requirements](https://github.com/r-a-y/bp-reply-by-email/wiki/Quick-Setup-with-GMail#server-requirements-) section for more info and tips on setting the "Keep Alive Connection" limit to a lower limit like 1 or 2 minutes.
-
-Then, check the RBE debug log.  Read point (4) for more info on this.
-
-**(4) Check the debug log**
-
-If you've connected successfully, but still haven't seen your post, RBE comes equipped with a debug log.
-
-You can view this log by navigating to **/wp-content/bp-rbe-debug.log** on your server.
-
-If you are seeing a lot of "Uh-oh! Looks like RBE is stuck!" entries, then you'll need to set your "Keep Alive Connection" limit to a lower interval until you no longer see this error on a consistent basis.
-
-Note down any errors you find and either [post a new issue](https://github.com/r-a-y/bp-reply-by-email/issues) publicly or contact me privately [here](http://scr.im/emailray).
-
-### bbPress
-
-For bbPress-related issues, view this page:
-https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
+You should use [Inbound Mode](https://github.com/r-a-y/bp-reply-by-email/wiki/Starter-Guide#1-inbound-email-mode).
