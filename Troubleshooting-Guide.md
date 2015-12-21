@@ -15,7 +15,7 @@ https://github.com/r-a-y/bp-reply-by-email/issues/31#issuecomment-14404127
 If you are using RBE in Inbound Mode, Mandrill's webhook will fail to post back a response to the server:  
 https://wordpress.org/support/topic/reply-by-email-not-working-with-mandrill#post-7806333
 
-At this time, if you want to use RBE in Inbound Mode, you'll have to wp-spamshield.  This section will be updated if there is a workaround.
+At this time, if you want to use RBE in Inbound Mode, you'll have to disable wp-spamshield.  This section will be updated if there is a workaround.
 
 ## 2) Check Debug log
 
