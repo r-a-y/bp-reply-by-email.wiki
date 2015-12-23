@@ -12,12 +12,12 @@ https://github.com/r-a-y/bp-reply-by-email/issues/31#issuecomment-14404127
 
 **WP-SpamShield Anti-Spam**
 
-If you are using RBE in Inbound Mode, Mandrill's webhook will fail to post back a response to the server:  
+If you are using RBE in Inbound Mode with WP-SpamShield, Mandrill's webhook might fail to post back a response to the server:  
 https://wordpress.org/support/topic/reply-by-email-not-working-with-mandrill#post-7806333
 
-At this time, if you want to use RBE in Inbound Mode, you'll have to disable wp-spamshield.  This section will be updated if there is a workaround.
+If you want to continue using WP-SpamShield with RBE in Inbound Mode, make sure WP-SpamShield's **Disable anti-spam for miscellaneous forms** option is checked.
 
-## 2) Check Debug log
+## 2) Check debug log
 
 If you've connected successfully, but still haven't seen your post, RBE comes equipped with a debug log.
 
