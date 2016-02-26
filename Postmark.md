@@ -4,7 +4,7 @@ For more on inbound email, read the corresponding ticket - https://github.com/r-
 
 #### Things we're going to do:
 
-1. Create an account at postmark.com.
+1. Create an account at postmarkapp.com.
 2. Set up a new subdomain that is used exclusively by Postmark. eg. `reply.example.com`.
 3. Add Postmark's MX records to this subdomain.
 4. In Postmark, register the subdomain and set the webhook.
@@ -14,7 +14,7 @@ ___
 
 #### Installation instructions:
 
-##### 1) Create an account at postmark.com
+##### 1) Create an account at postmarkapp.com
 
 Self-explanatory.
 
