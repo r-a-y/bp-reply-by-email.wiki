@@ -20,10 +20,10 @@ Inbound mode requires using a third-party provider to process emails.  Once the 
 
 The main thing you'll have to do is set up and configure a new subdomain for use with the inbound provider from your domain registrar.
 
-Currently, [Mandrill](http://mandrill.com) is supported as an inbound provider.
+Currently, the following are supported as inbound providers:
 
-To find out how to set up your site with Inbound Email and Mandrill, read this guide:<br>
-https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill
+* [Postmark](https://postmarkapp.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Postmark) for set up instructions.
+* [Mandrill](http://mandrill.com) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill) for set up instructions.
 
 Sites hosted on shared hosts should _definitely_ use this option.
 
