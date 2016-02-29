@@ -27,7 +27,19 @@ Note down any errors you find and either [post a new issue](https://github.com/r
 
 ## 3) IMAP Mode ##
 
-### I replied to a RBE email, but it hasn't posted on my site yet <a name="no-post"></a>
+**I'm using GMail and have entered my login credentials, but I am always seeing the `"Reply By Email is currently NOT CONNECTED. Please refresh the page to initiate a connection."` notice on the RBE settings page**<a name="gmail-notconnected"></a>
+
+This issue is caused by GMail's increased security settings.
+
+1. Visit this page:<br>
+http://www.google.com/accounts/DisplayUnlockCaptcha
+2. Click on the blue `Continue` button.
+3. Next, go to RBE's settings page and click on "Save Changes" so RBE will initiate an IMAP login attempt.
+4. Now, RBE should say it is `Connected`.
+
+----
+
+**I replied to a RBE email, but it hasn't posted on my site yet <a name="no-post"></a>**
 
 Here are some things to try:
 
