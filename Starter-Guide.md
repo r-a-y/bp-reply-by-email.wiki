@@ -24,6 +24,7 @@ Currently, the following are supported as inbound providers:
 
 * [Postmark](https://postmarkapp.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Postmark) for set up instructions.
 * [SparkPost](https://www.sparkpost.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/SparkPost) for set up instructions.
+* [SendGrid](https://sendgrid.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/SendGrid) for set up instructions.
 * [Mandrill](http://mandrill.com) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill) for set up instructions.
 
 Sites hosted on shared hosts should _definitely_ use this option.
