@@ -27,6 +27,12 @@ Currently, the following are supported as inbound providers:
 * [SendGrid](https://sendgrid.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/SendGrid) for set up instructions.
 * [Mandrill](http://mandrill.com) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill) for set up instructions.
 
+To find out which inbound provider is for you, [read this comparison guide](https://github.com/r-a-y/bp-reply-by-email/issues/77).
+
+Personally, this is what I would recommend:
+* For non-developers who are setting this up, I would either recommend SendGrid or Postmark.
+* For developers, I would recommend SparkPost.
+
 Sites hosted on shared hosts should _definitely_ use this option.
 
 ### (2) IMAP Mode
