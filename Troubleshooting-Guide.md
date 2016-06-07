@@ -31,7 +31,7 @@ Note down any errors you find and either [post a new issue](https://github.com/r
 
 This issue is caused by GMail's increased security settings.
 
-To fix this, follow the information listed 
+To fix this:
 
 1. Open your web browser and login to GMail with the credentials you are using for RBE.
 2. Turn on "Access for less secure apps" by going to this page:<br>
