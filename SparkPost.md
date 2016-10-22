@@ -2,6 +2,12 @@ As of v1.0-RC4, RBE supports SparkPost as an inbound provider.
 
 For more on inbound email, read the corresponding ticket - https://github.com/r-a-y/bp-reply-by-email/issues/46.
 
+**This guide requires knowledge of how to send POST requests via either cURL or using an app like Postman to communicate with the SparkPost API.**
+
+If you are not a developer, please choose a different inbound provider listed in the [Starter Guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Starter-Guide#1-inbound-email-mode).
+
+___
+
 #### Things we're going to do:
 
 1. Create an account at sparkpost.com and an API key.
@@ -10,6 +16,9 @@ For more on inbound email, read the corresponding ticket - https://github.com/r-
 4. In SparkPost, register the subdomain.
 5. In SparkPost, register the webhook.
 6. Install the master branch of RBE (1.0-RC4 or later) and add the subdomain to RBE's settings page.
+
+SparkPost also has their own help article that you can also refer to for steps 1-5:<br>
+https://support.sparkpost.com/customer/portal/articles/2039614-enabling-inbound-email-relaying-relay-webhooks
 
 ___
 
@@ -37,7 +46,7 @@ ___
 
 Login to your domain registrar's dashboard and create a new subdomain.
 
-Let's say `example.com` is your WordPress site, you'll want to create a dedicated subdomain used only by Mandrill.  eg. `reply.example.com`.  Change `reply` to whatever suits your fancy.  This will be used in emails for the `Reply-To` email header - `XXX@reply.example.com` - so choose carefully.
+Let's say `example.com` is your WordPress site, you'll want to create a dedicated subdomain used only by SparkPost.  eg. `reply.example.com`.  Change `reply` to whatever suits your fancy.  This will be used in emails for the `Reply-To` email header - `XXX@reply.example.com` - so choose carefully.
 
 ___
 
@@ -57,39 +66,36 @@ ___
 
 ##### 4) In SparkPost, register the subdomain.
 
-SparkPost does not have a UI in their dashboard to register the subdomain.
+As of writing, SparkPost does not have a UI in their dashboard to register a subdomain.
 
-However, they do have a web console.  Follow these steps to register your subdomain with SparkPost.
+1. Ensure that you are familiar with the SparkPost API:<br>
+https://developers.sparkpost.com/api/index.html
 
-1. Go to:<br>
-https://developers.sparkpost.com/api/#/reference/inbound-domains/create-and-list/create-an-inbound-domain
-2. On the right sidebar, click on "Switch to Console".
-3. Under "Body", for the `domain` field, type in the subdomain you created in step 2.
-4. Click on "Headers".  Under the `Authorization` field, type in the API key you created in step 1.
-5. To register your subdomain, click on the green `Call Resource` button.
-6. After you click on the `Call Resource` button, scroll down and ensure that the request did not return any errors.  If the request did not get any unauthorized errors, your subdomain is registered with SparkPost.
+   Particularly, setting the `Authorization` header to the API key we created in step 1.
+
+2. Use the following API call:<br>
+https://developers.sparkpost.com/api/inbound-domains.html#inbound-domains-create-and-list-post
 
 ___
 
 ##### 5) In SparkPost, register the webhook.
 
-SparkPost does not have a UI in their dashboard to register an inbound webhook.
+As of writing, SparkPost does not have a UI in their dashboard to register an inbound domain webhook.
 
-However, they do have a web console.  Follow these steps to register your webhook with SparkPost.
+1. Ensure that you are familiar with the SparkPost API:<br>
+https://developers.sparkpost.com/api/index.html
 
-1. Go to:<br>
-https://developers.sparkpost.com/api/#/reference/relay-webhooks/create-and-list/create-a-relay-webhook
-2. On the right sidebar, click on "Switch to Console".
-3. Under "Body":
+    Particularly, setting the `Authorization` header to the API key we created in step 1.
+
+2. Use the following API call:<br>
+   https://developers.sparkpost.com/api/relay-webhooks.html#relay-webhooks-create-and-list-post
+
    * For the `name` field, type in a name that you can identify with your site.
    * For the `target` field, type in the URL to your WordPress install.
    * For the `auth_token` field, type in a unique passphrase.  This is optional, but is useful if you want additional security when parsing webhook responses from SparkPost.
    * For the `domain` field, enter the subdomain you created in step 2.
-4. Click on the "Headers" tab.  Under the `Authorization` field, type in the API key you created in step 1.
-5. To register your subdomain, click on the green `Call Resource` button.
-6. After you click on the `Call Resource` button, scroll down and ensure that the request did not return any errors.  If the request did not get any unauthorized errors, your webhook is registered with SparkPost.
 
-(optional) If you entered an `auth_token` in point 3, open `wp-config.php` and add the following line:
+(optional) If you entered an `auth_token` in point 2, open `wp-config.php` and add the following line:
 
     define( 'BP_RBE_SPARKPOST_WEBHOOK_TOKEN', 'THE STRING YOU ADDED FOR AUTH_TOKEN' );
 
