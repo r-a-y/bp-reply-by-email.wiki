@@ -15,7 +15,7 @@ This feature requires installing the [BP Group Email Subscription Plugin](http:/
 
 **Note:** You can only reply to group forum topics and posts via email if you've setup your group to receive either "*All Mail*" or "*New Topics*" in BP Group Email Subscription.
 
-### Why does Reply By Email rely on traffic on my site? <a name="traffic"></a>
+### IMAP Mode - Why does Reply By Email rely on traffic on my site? <a name="traffic"></a>
 
 BuddyPress Reply By Email hooks into WordPress' scheduling functions and hooks.  (Good!)
 However, the way WordPress works is these schedules are only fired when a user visits your site. (Not-so-good!)
@@ -34,7 +34,7 @@ Here are a couple of free options that allow you to do just that!
 
 If you know of any others, let me know and I'll list them here!
 
-### Does Reply By Email work with alternate IMAP providers other than GMail? <a name="imap"></a>
+### IMAP Mode - Does Reply By Email work with alternate IMAP providers other than GMail? <a name="imap"></a>
 
 In theory, yes.  But, they haven't been tested with the plugin so far.
 
