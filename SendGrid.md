@@ -60,5 +60,5 @@ ___
 4. Do the following:
      - For **Mode**, select `Inbound Email`.
      - For **Provider**, select `SendGrid`.
-     - For **Inbound Domain**, type in the subdomain you set up in Postmark. Save the settings.
+     - For **Inbound Domain**, type in the subdomain you set up in SendGrid. Save the settings.
 5. Now test out RBE!  At-mention someone on the frontend and try to reply to that person via email.  See if a reply is sent back.  If you are able to reply to one another, RBE is working!
