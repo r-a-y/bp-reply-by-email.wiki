@@ -87,12 +87,12 @@ https://developers.sparkpost.com/api/index.html
 
     Particularly, setting the `Authorization` header to the API key we created in step 1.
 
-2. Use the following API call:<br>
+2. Use the following API call (all parameters are required):<br>
    https://developers.sparkpost.com/api/relay-webhooks.html#relay-webhooks-create-and-list-post
 
    * For the `name` field, type in a name that you can identify with your site.
    * For the `target` field, type in the URL to your WordPress install.
-   * For the `auth_token` field, type in a unique passphrase.  This is optional, but is useful if you want additional security when parsing webhook responses from SparkPost.
+   * For the `auth_token` field, type in a unique passphrase.  This can be used to verify that POST responses are coming from SparkPost.
    * For the `domain` field, enter the subdomain you created in step 2.
 
 (optional) If you entered an `auth_token` in point 2, open `wp-config.php` and add the following line:
