@@ -48,7 +48,7 @@ Sites hosted on shared hosts should _not_ use this option.
 
 Technically, this plugin uses the `set_time_limit()` function, which shared hosts mostly ignore.  If you encounter issues, try setting the `Keep Alive Connection` limit in the settings area to a shorter duration like 1 or 2 minutes.  However, this still might not solve the problem.  The codebase could be improved to help those on shared hosts, but this is not a priority at the moment.
 
-Even on dedicated servers, this mode can sometimes be not reliable when a new inbox check is required and your site has a ton of traffic due to race conditions.
+v1.0-RC5 implements a better IMAP auto-connect mode.  For more info and how to configure this setting, please view [this page](https://github.com/r-a-y/bp-reply-by-email/wiki/IMAP-Autoconnect-Mode).
 
 To find out how to use GMail and IMAP mode, read this guide:<br>
 https://github.com/r-a-y/bp-reply-by-email/wiki/Quick-Setup-with-GMail
