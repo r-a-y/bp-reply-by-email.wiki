@@ -26,7 +26,16 @@ ___
 
 ##### 1) Create an account at sparkpost.com and an API key.
 
-If you do not need to send mail with SparkPost, you do not have to fill in the sending domain when prompted.
+Create an account at SparkPost.
+
+You'll need to complete the entire "Getting Started" section after you have registered your account.  A detailed guide can be found here:<br>
+https://www.sparkpost.com/docs/getting-started/getting-started-sparkpost
+
+----
+
+**IMPORTANT: If you do not plan on sending email with SparkPost, you still need to create and verify a sending domain as well as sending out at least one email with SparkPost per month in order to keep your account active**
+
+----
 
 Once you have created your account, we need to create a dedicated API key for inbound email:
 
