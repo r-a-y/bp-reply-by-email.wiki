@@ -1,14 +1,15 @@
 ### (1) GMail
 1. Create a [brand-new GMail account](https://accounts.google.com/SignUp?service=mail&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F). (Something specific to your site like yoursite.reply@gmail.com.) **Do not use an existing Gmail account!**  If you use Google Apps, create a new, dedicated email account in your Google Apps dashboard.
 1. Once you've created your GMail account, [enable IMAP in GMail](https://support.google.com/mail/bin/answer.py?hl=en&answer=77695).
+1. You will also need to create an app-specific password for use with GMail. This password will only be used with the BP Reply By Email plugin and is more secure than using your regular account password. In order to create an app password, you will need to turn on two-step verification for your Google account. [Learn more about app passwords here](https://support.google.com/accounts/answer/185833?hl=en).
 
 ### (2) Activate the plugin
 1. Now, login to the WP dashboard and activate the **BuddyPress Reply By Email** plugin. (If you're using Multisite, at this time, it is recommended to activate the plugin on the root blog only. Do not network-activate the plugin.)
 1. Once you've activated the plugin, navigate to "**BuddyPress > BP Reply By Email**". (If you're using Multisite, navigate to the root blog's dashboard and navigate to "**Settings > BP Reply By Email**".)
 1. If you see a section called "Webhost Warnings", please resolve any issues that appear. (See "[Server Requirements](#server)" section below.)
 1. On the settings page, check the "**Using GMail?**" checkbox and in the **Username** field, enter in the full email address you created in step 1.  Also enter in the password in the **Password** field.  Submit the form.
-   - **Note:** If you are continuously seeing the `"Reply By Email is currently NOT CONNECTED. Please refresh the page to initiate a connection."` notice with no error messages, you will need to allow RBE access to login to your account in GMail.  Try following the steps listed here:<br>
-https://github.com/r-a-y/bp-reply-by-email/wiki/Troubleshooting-Guide#gmail-notconnected
+   - **Note:** If you are continuously seeing the `"Reply By Email is currently NOT CONNECTED. Please refresh the page to initiate a connection."`, please create and use an app password instead:<br>
+https://support.google.com/mail/bin/answer.py?hl=en&answer=77695
 1. If you want to use bbPress for group forums, follow this guide as well - https://github.com/r-a-y/bp-reply-by-email/wiki/bbPress
 
 ### (3) Test the plugin
