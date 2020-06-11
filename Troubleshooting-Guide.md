@@ -31,16 +31,10 @@ Note down any errors you find and either [post a new issue](https://github.com/r
 
 This issue is caused by GMail's increased security settings.
 
-To fix this:
+To fix this, you should use an app password on the settings page instead of your Gmail password. An app password can only be created when 2-step verification is enabled for your Google account.
 
-1. Open your web browser and login to GMail with the credentials you are using for RBE.
-2. Turn on "Access for less secure apps" by going to this page:<br>
-https://www.google.com/settings/security/lesssecureapps
-2. Now, visit this page:<br>
-http://www.google.com/accounts/DisplayUnlockCaptcha
-3. Click on the blue `Continue` button.
-4. Next, go to RBE's settings page and click on "Save Changes" so RBE will initiate an IMAP login attempt.
-5. Now, RBE should say it is `Connected`.
+To create an app password for use specifically with BP Reply By Email, read the following page for more info:<br>
+https://support.google.com/accounts/answer/185833?hl=en
 
 ----
 
