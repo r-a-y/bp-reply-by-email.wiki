@@ -102,7 +102,7 @@ https://developers.sparkpost.com/api/index.html
    * For the `name` field, type in a name that you can identify with your site.
    * For the `target` field, type in the URL to your WordPress install.
    * For the `auth_token` field, type in a unique passphrase.  This can be used to verify that POST responses are coming from SparkPost.
-   * For the `domain` field, enter the subdomain you created in step 2.
+   * For the `match` field, enter the subdomain you created in step 2 as `{"domain":"REPLACE_WITH_YOUR_DOMAIN HERE"}`. This needs to be in JSON format. View the SparkPost documentation for more details.
 
 (optional) If you entered an `auth_token` in point 2, open `wp-config.php` and add the following line:
 
