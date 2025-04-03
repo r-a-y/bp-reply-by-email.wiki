@@ -34,7 +34,7 @@ Postmark requires the following MX record to be set for your subdomain:
 
 > In your DNS configuration, create an MX record that points to inbound.postmarkapp.com and give it a value of 10.
 
-Quoted from http://developer.postmarkapp.com/developer-process-domain.html.
+Quoted from https://postmarkapp.com/developer/user-guide/inbound/inbound-domain-forwarding.
 
 Configure your subdomain to use this record in your domain registrar's dashboard.
 
@@ -43,12 +43,12 @@ ___
 ##### 4) In Postmark, register the subdomain and set the webhook.
 
 Read step 2 of this document:
-http://developer.postmarkapp.com/developer-process-domain.html
+https://postmarkapp.com/developer/user-guide/inbound/inbound-domain-forwarding
 
 1. Login to Postmark and click on your server that you created during account creation.
-2. Next, click on "Settings", followed by "Inbound".
+2. Next, click on your inbound stream and then click on "Settings".
 3. Under "Inbound Domain Forwarding", enter the subdomain you created in step 2 (eg. `reply.example.com`)
-4. Under "Webhook", type in the URL to your WordPress install.
+4. Under "Webhook", type in the URL to your WordPress install. URL must be publicly-accessible.
 4. Save.
 
 ___
