@@ -31,7 +31,7 @@ Sites hosted on shared hosts should _definitely_ use this option.
 
 As of 2025, Postmark offers a free tier to test inbound email, while SendGrid has a 60-day free trial. SparkPost (now part of Bird) requires being on the Premier tier. Mandrill hasn't been tested since they were acquired by Intuit Mailchimp and might require an update to work correctly, but apparently does offer a demo as well.
 
-To find out the differences between these providers and also a list of potential inbound providers that could be implemented. [View this page](https://github.com/r-a-y/bp-reply-by-email/issues/77).
+To find out the differences between these providers and also a list of potential inbound providers that could be implemented, [view this page](https://github.com/r-a-y/bp-reply-by-email/issues/77).
 
 ### (2) IMAP Mode
 
