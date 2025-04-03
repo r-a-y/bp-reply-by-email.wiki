@@ -1,7 +1,3 @@
-As of commit 12f2782, RBE supports Postmark as an inbound provider.
-
-For more on inbound email, read the corresponding ticket - https://github.com/r-a-y/bp-reply-by-email/issues/46.
-
 #### Things we're going to do:
 
 1. Create an account at postmarkapp.com.
