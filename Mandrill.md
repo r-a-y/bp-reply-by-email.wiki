@@ -4,11 +4,12 @@ We're mostly interested in Mandrill's [inbound email processing feature](https:/
 
 #### Things we're going to do:
 
-1. Create an account at mailchimp.com and set up their transactional email demo.
-2. Think of a subdomain for use with RBE. eg. `reply.example.com`.
+1. Create an account at mailchimp.com and set up their transactional email demo
+2. Think of a subdomain for use with RBE. eg. `reply.example.com`
 3. Add Mandrill's MX records to this subdomain
 4. In Mandrill, register the subdomain and add a route
-5. Install RBE and add the subdomain to RBE's settings page
+5. (Optional) Increase security by adding a few defines to your wp-config.php file
+6. Install RBE and add the subdomain to RBE's settings page
 
 ___
 
@@ -51,7 +52,7 @@ Copy the MX records as shown when you clicked on the **View Setup Instructions**
 
 ___
 
-#### 4) In Mandrill, register the subdomain and add a route
+##### 4) In Mandrill, register the subdomain and add a route
 
 In Mandrill, go back to this page:<br>
 https://mandrillapp.com/inbound
@@ -69,7 +70,26 @@ Hit **Save**.
 
 ___
 
-##### 5) Install and configure RBE on your WordPress site
+##### 5) (Optional) Increase security by adding a few defines to your wp-config.php file
+
+When you just created your route, Mandrill automatically created a key for this inbound email webhook. You can find this webhook here:<br>
+https://mandrillapp.com/settings/webhooks/
+
+On this page, find the key for the route you just created and copy it.
+
+Next, in your `wp-config.php` file (or a similar file where you might have other PHP constants), add the following lines:
+
+    // This should be the same URL you used when you registered your route in step 4.
+    define( 'BP_RBE_MANDRILL_WEBHOOK_URL', 'ENTER YOUR WEBHOOK URL HERE' );
+
+    // This should be the key you copied from https://mandrillapp.com/settings/webhooks/
+    define( 'BP_RBE_MANDRILL_WEBHOOK_KEY', 'PASTE YOUR WEBHOOK KEY HERE' );
+
+This will increase security to ensure that webhook responses were actually sent from Mandrill.
+
+___
+
+##### 6) Install and configure RBE on your WordPress site
 
 1. Download the latest master branch of RBE - https://github.com/r-a-y/bp-reply-by-email/archive/master.zip
 2. Extract the plugin to `/wp-content/plugins/`.
