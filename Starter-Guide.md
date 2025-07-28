@@ -23,13 +23,13 @@ The main thing you'll have to do is set up and configure a new subdomain for use
 Currently, the following are supported as inbound providers:
 
 * [Postmark](https://postmarkapp.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Postmark) for set up instructions.
+* [Mandrill](http://mandrill.com) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill) for set up instructions.
 * [SendGrid](https://sendgrid.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/SendGrid) for set up instructions.
 * [SparkPost](https://www.sparkpost.com/) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/SparkPost) for set up instructions.
-* [Mandrill](http://mandrill.com) - [Read the wiki guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Mandrill) for set up instructions.
 
 Sites hosted on shared hosts should _definitely_ use this option.
 
-As of 2025, Postmark offers a free tier to test inbound email, while SendGrid has a 60-day free trial. SparkPost (now part of Bird) requires being on the Premier tier. Mandrill hasn't been tested since they were acquired by Intuit Mailchimp and might require an update to work correctly, but apparently does offer a demo as well.
+As of 2025, both Postmark and Mandrill offers a free limit to test inbound email, while SendGrid has a 60-day free trial. SparkPost (now part of Bird) requires being on the Premier tier.
 
 To find out the differences between these providers and also a list of potential inbound providers that could be implemented, [view this page](https://github.com/r-a-y/bp-reply-by-email/issues/77).
 
