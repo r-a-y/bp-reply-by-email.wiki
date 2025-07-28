@@ -1,30 +1,33 @@
-As of v1.0-20140501, RBE supports inbound email.
+Mandrill (now owned by Intuit Mailchimp) is an email transactional service.
 
-For more on inbound email, read the corresponding ticket - https://github.com/r-a-y/bp-reply-by-email/issues/46.
-
-Mandrill is added as the default inbound provider.
+We're mostly interested in Mandrill's [inbound email processing feature](https://mailchimp.com/developer/transactional/guides/set-up-inbound-email-processing/).
 
 #### Things we're going to do:
 
-1. Create an account at mandrill.com.
-2. Set up a new subdomain that is used exclusively by Mandrill. eg. `reply.example.com`.
-3. Add Mandrill's MX records to this subdomain.
-4. In Mandrill, register the subdomain and add a route.
-5. Install the master branch of RBE (1.0-20140501 or later) and add the subdomain to RBE's settings page.
+1. Create an account at mailchimp.com and set up their transactional email demo.
+2. Think of a subdomain for use with RBE. eg. `reply.example.com`.
+3. Add Mandrill's MX records to this subdomain
+4. In Mandrill, register the subdomain and add a route
+5. Install RBE and add the subdomain to RBE's settings page
 
 ___
 
 #### Installation instructions:
 
-##### 1) Create an account at mandrill.com
+##### 1) Create an account at mailchimp.com and set up their transactional email demo
 
-Self-explanatory.
+Create a free account at Mailchimp.com at `https://mailchimp.com/signup/?plan=free_monthly_plan_v0&locale=en`.
+
+Once you've created the account, login to their admin dashboard and follow these steps to set up their Transactional Email Demo:<br>
+https://mailchimp.com/help/transactional-email-demo/#Try_the_Mailchimp_Transactional_demo
+
+A big caveat with their Transactional Email Demo is you can only receive 100 inbound emails a day. What this means is if you anticipate your users replying by email (or posting forum topics by email) more than 100 times a day, you will have to upgrade your account to Mailchimp's Standard tier, which is $20/month.
 
 ___
 
-##### 2) Create a subdomain at your domain registrar's dashboard
+##### 2) Think of a subdomain for use with RBE
 
-Login to your domain registrar's dashboard and create a new subdomain.
+Once you have set up Transactional Email, you'll need to think of a subdomain to use exclusively with RBE.
 
 Let's say `example.com` is your WordPress site, you'll want to create a dedicated subdomain used only by Mandrill.  eg. `reply.example.com`.  Change `reply` to whatever suits your fancy.  This will be used in emails for the `Reply-To` email header - `XXX@reply.example.com` - so choose carefully.
 
@@ -32,17 +35,23 @@ ___
 
 ##### 3) Add Mandrill's MX records for your new subdomain
 
-Login to Mandrill and go to this page:<br>
+With your new, chosen subdomain, go to this page:<br>
 https://mandrillapp.com/inbound
 
-Click on the **View Setup Instructions** button and you should see something like this:<br>
-![Screenshot of MX records](http://kbcdn.mandrill.com/mx-records.png)
+This will ask you to login at Mailchimp.
+
+Next, follow these instructions:<br>
+https://mailchimp.com/developer/transactional/guides/set-up-inbound-email-processing/#add-your-inbound-domain
+
+Basically, you will click on the **View Setup Instructions** button and you should see something like this:
+
+![Screenshot of MX records](https://images.ctfassets.net/cxsachrr7h0p/5byPUU0mX8AHIWLVym3jTT/eacde28fba536322a4033f5e725ed964/mxsetup.png?w=400&fm=webp)
 
 Copy the MX records as shown when you clicked on the **View Setup Instructions** button and configure your subdomain to use these records in your domain registrar's dashboard.
 
 ___
 
-##### 4) In Mandrill, register the subdomain and add a route.
+#### 4) In Mandrill, register the subdomain and add a route
 
 In Mandrill, go back to this page:<br>
 https://mandrillapp.com/inbound
