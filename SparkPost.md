@@ -1,7 +1,3 @@
-As of v1.0-RC4, RBE supports SparkPost as an inbound provider.
-
-For more on inbound email, read the corresponding ticket - https://github.com/r-a-y/bp-reply-by-email/issues/46.
-
 **This guide requires knowledge of how to send POST requests via either cURL or using an app like Postman to communicate with the SparkPost API.**
 
 If you are not a developer, please choose a different inbound provider listed in the [Starter Guide](https://github.com/r-a-y/bp-reply-by-email/wiki/Starter-Guide#1-inbound-email-mode).
@@ -43,9 +39,7 @@ Once you have created your account, we need to create a dedicated API key for in
 2. Go to `Account > API Keys`.
 3. Click on `New API Key`.
 4. Under `API Key Name`, give it a name that you can identify with your site.
-5. Under `API Permissions`, select:
-   - Inbound Domains: Read/Write
-   - Relay Webhooks: Read/Write
+5. Under `API Permissions`, select "All".
 6. Save by clicking on `Add API Key`.
 7. This will show your API key.  Make sure you save this key so we can reference it later as SparkPost only shows the API key once.
 
